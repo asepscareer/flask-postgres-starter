@@ -12,7 +12,7 @@ Flask-Marshmallow==0.15.0
 marshmallow-sqlalchemy==0.29.0
 
 # Configuration & Utilities
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # API Documentation
 flasgger==0.9.5
